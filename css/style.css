@@ -1,0 +1,31 @@
+.sidebar {
+    position: fixed;
+    top: 56px;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    height: calc(100vh - 56px);
+    overflow-y: auto;
+}
+
+.main-content {
+    margin-top: 56px;
+}
+
+[data-bs-theme="dark"] .sidebar {
+    background-color: #1a1d20 !important;
+    border-color: #373b3e !important;
+}
+
+[data-bs-theme="dark"] .card-header {
+    background-color: #2b3035 !important;
+}
+
+[data-bs-theme="dark"] .nav-link.text-dark {
+    color: #dee2e6 !important;
+}
+
+[data-bs-theme="dark"] .modal-content {
+    background-color: #1a1d20;
+    border-color: #373b3e;
+}
